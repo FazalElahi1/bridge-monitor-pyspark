@@ -1,0 +1,5 @@
+{"event_time": "2025-11-08T17:04:29.477054", "bridge_id": "BRIDGE_001", "sensor_type": "vibration", "value": 0.074, "ingest_time": "2025-11-08T17:05:01.477149"}
+{"event_time": "2025-11-08T17:04:12.477054", "bridge_id": "BRIDGE_002", "sensor_type": "vibration", "value": 0.95, "ingest_time": "2025-11-08T17:05:01.477207"}
+{"event_time": "2025-11-08T17:04:33.477054", "bridge_id": "BRIDGE_003", "sensor_type": "vibration", "value": 0.109, "ingest_time": "2025-11-08T17:05:01.477257"}
+{"event_time": "2025-11-08T17:04:22.477054", "bridge_id": "BRIDGE_004", "sensor_type": "vibration", "value": 1.878, "ingest_time": "2025-11-08T17:05:01.477303"}
+{"event_time": "2025-11-08T17:04:23.477054", "bridge_id": "BRIDGE_005", "sensor_type": "vibration", "value": 0.378, "ingest_time": "2025-11-08T17:05:01.477352"}

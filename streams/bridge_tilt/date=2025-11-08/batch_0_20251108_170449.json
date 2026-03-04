@@ -1,0 +1,5 @@
+{"event_time": "2025-11-08T17:03:55.404232", "bridge_id": "BRIDGE_001", "sensor_type": "tilt", "value": 0.306, "ingest_time": "2025-11-08T17:04:49.404322"}
+{"event_time": "2025-11-08T17:03:56.404232", "bridge_id": "BRIDGE_002", "sensor_type": "tilt", "value": 1.726, "ingest_time": "2025-11-08T17:04:49.404366"}
+{"event_time": "2025-11-08T17:04:47.404232", "bridge_id": "BRIDGE_003", "sensor_type": "tilt", "value": 1.867, "ingest_time": "2025-11-08T17:04:49.404397"}
+{"event_time": "2025-11-08T17:04:07.404232", "bridge_id": "BRIDGE_004", "sensor_type": "tilt", "value": 1.904, "ingest_time": "2025-11-08T17:04:49.404425"}
+{"event_time": "2025-11-08T17:04:49.404232", "bridge_id": "BRIDGE_005", "sensor_type": "tilt", "value": 1.762, "ingest_time": "2025-11-08T17:04:49.404455"}

@@ -1,0 +1,5 @@
+{"event_time": "2025-11-08T17:04:29.477054", "bridge_id": "BRIDGE_001", "sensor_type": "temperature", "value": 19.5, "ingest_time": "2025-11-08T17:05:01.477131"}
+{"event_time": "2025-11-08T17:04:12.477054", "bridge_id": "BRIDGE_002", "sensor_type": "temperature", "value": 28.99, "ingest_time": "2025-11-08T17:05:01.477194"}
+{"event_time": "2025-11-08T17:04:33.477054", "bridge_id": "BRIDGE_003", "sensor_type": "temperature", "value": 24.31, "ingest_time": "2025-11-08T17:05:01.477244"}
+{"event_time": "2025-11-08T17:04:22.477054", "bridge_id": "BRIDGE_004", "sensor_type": "temperature", "value": 16.63, "ingest_time": "2025-11-08T17:05:01.477291"}
+{"event_time": "2025-11-08T17:04:23.477054", "bridge_id": "BRIDGE_005", "sensor_type": "temperature", "value": 32.02, "ingest_time": "2025-11-08T17:05:01.477340"}
